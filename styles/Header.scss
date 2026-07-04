@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+
+.head-container{
+  top:0;
+  margin-bottom: 2rem;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    height: 5rem;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 2px 10px  rgba(174, 170, 170, 0.611);
+
+    .nav-bar{
+        width: 95%;
+        height: 4rem;
+      //  background-color: aliceblue;
+        display: flex;
+
+        .logo{
+            width: 5%;
+            height: 4rem;
+         //   background-color: rgb(17, 17, 16);
+            .myntra-logo{
+                width: 5rem;
+                height: 4rem;
+            }
+        }
+
+        .menu {
+  width: 42%;
+  height: 4rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: relative;   // important
+
+  .men {
+    font-weight: 600;
+    font-size: 15px;
+  
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+/*Underline at bottom of navbar */
+.dropbtn {
+  position: relative;
+  cursor: pointer;
+  padding-bottom: 20px;
+}
+
+.dropbtn::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;   // pushes line to bottom of navbar
+  width: 100%;
+  height: 3px;
+  background-color: rgb(255, 47, 0);
+  transform: scaleX(0);
+  
+}
+
+.dropdown:hover .dropbtn::after {
+  transform: scaleX(1);
+}
+
+/* FULL WIDTH DROPDOWN */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 225%;
+  left: -150px;
+  width: 40vw;
+  background: white;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  z-index: 999;
+  padding: 0;   // important
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Main Mega Layout */
+.dropdown-inner {
+  display: flex;
+}
+
+/* Left side (white) */
+.left {
+  width: 50%;
+  padding: 30px 60px;
+  background: white;
+}
+
+/* Right side (FULL GREY AREA) */
+.right {
+  width: 50%;
+  padding: 30px 60px;
+  background: #f5f5f6;   // 🔥 Myntra grey
+}
+
+/* Headings */
+.dropdown-inner span {
+  color: #ff3f6c;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Items */
+.dropdown-inner p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.dropdown-inner p:hover {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+            .women{
+                
+                font-weight: 600;
+                font-size: 15px;
+            }
+            .kids{
+                
+                font-weight: 600;
+                font-size: 15px;
+            }
+            .home{
+                
+                font-weight: 600;
+                font-size: 15px;
+            }
+            .beauty{
+                
+                font-weight: 600;
+                font-size: 15px;
+            }
+            .genz{
+                
+                font-weight: 600;
+                font-size: 15px;
+            }
+            .studio{
+                
+                font-weight: 600;
+                font-size: 15px;
+            }
+
+        }
+
+        .search-bar{
+             position: relative;
+            width: 37%;
+            height: 4rem;
+           // background-color: blueviolet;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            .search-icon{
+                position: absolute;
+            }
+            .search{
+                background-color: rgba(236, 232, 232, 0.344);
+                border-radius: 5px;
+                border: none;
+                width: 90%;
+                padding: 0.6rem;
+            }
+        }
+
+        .icons {
+  width: 16%;
+  height: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  .profile {
+    width: 20%;
+    font-size: 20px;
+      // 🔥 VERY IMPORTANT
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    p{
+      font-size: medium;
+    }
+  }
+  .profile .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 50px;   // adjust according to header height
+  height: 35rem;
+  width: 310px;
+  background: white;
+    border-radius: 4px;
+  z-index: 1000;
+  overflow-y: auto;
+  .welcome-box{
+    font-size: 15px;
+    .wel{
+      font-weight: bold;
+    }
+    button{
+      background-color: white;
+      color: #ff3f6c;
+      border: 1px solid lavenderblush;
+    }
+  }
+  .dropdown-content .left p{
+    font-size: 55px;
+  }
+}
+
+.profile:hover .dropdown-content {
+  display: block;
+}
+
+            .wishlist{
+             width: 20%;
+             font-size: 25px;
+              
+            }
+            .cart{
+             width: 20%;
+             font-size: 25px;
+              
+            }
+        }
+    }
+}

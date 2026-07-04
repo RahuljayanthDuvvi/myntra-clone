@@ -1,0 +1,469 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.body-main{
+    margin-top: 4rem;
+    width: 100%;
+    height: 640vh;
+    //background-color: blue;
+    display: flex;
+    //justify-content: center;
+    flex-direction: column;
+    
+
+    .voucher{
+        margin-top: 1rem;
+        width: 100%;
+        height: 18rem;
+       // background-color: aliceblue;
+        padding: 1rem;
+     
+        
+        .img{
+            width: 95%;
+            height: 15rem;
+        }
+    }
+
+  .carousel{
+  width: 100%;
+  
+  height: 27rem;
+}
+
+.carousel-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+
+
+.cards{
+        width: 100%;
+        height:26rem ;
+       // background-color: aliceblue;
+        margin-bottom: 5rem;
+         .text{
+         
+            width: 95%;
+            height: 6rem;
+            text-align: left;
+         //   background-color: aqua;
+       
+        }
+
+         .card{
+      
+          width: 100%;
+          height: 20rem;
+         // background-color: antiquewhite;
+          display: flex;
+          flex-direction: row;
+
+          .cc1{
+            width: 20%;
+            height: 20rem;
+            .cimg1{
+                width: 100%;
+                height: 20rem;
+            }
+          }
+          .cc2{
+            width: 20%;
+            height: 20rem;
+            .cimg2{
+                width: 100%;
+                height: 20rem;
+            }
+          }
+          .cc3{
+            width: 20%;
+            height: 20rem;
+            .cimg3{
+                width: 100%;
+                height: 20rem;
+            }
+          }
+          .cc4{
+            width: 20%;
+            height: 20rem;
+            .cimg4{
+                width: 100%;
+                height: 20rem;
+            }
+          }
+          .cc5{
+            width: 20%;
+            height: 20rem;
+            .cimg5{
+                width: 100%;
+                height: 20rem;
+            }
+          }
+             
+    }
+
+    
+}
+
+
+
+
+
+
+      
+
+    .card2{
+        width: 100%;
+        height:26rem ;
+       // background-color: aliceblue;
+        margin-bottom: 5rem;
+         .text{
+         
+            width: 95%;
+            height: 6rem;
+            text-align: left;
+        //    background-color: aqua;
+       
+        }
+
+         .cards1{
+      
+            width: 100%;
+          display: flex;
+          
+            height: 20rem;
+         //   background-color: rgb(32, 138, 230);
+            .c1{
+                //background-color: aliceblue;
+                width: 17%;
+                height: 20rem;
+                .cim1{
+                    width: 100%;
+                    height: 20rem;
+
+                }
+            }
+            .c2{
+               // background-color: rgb(2, 10, 16);
+              width: 17%;
+                height: 20rem;
+                .cim2{
+                    width: 100%;
+                    height: 20rem;
+                }
+            }
+            .c3{
+               // background-color: aliceblue;
+                width: 17%;
+                height: 20rem;
+                .cim3{
+                    width: 100%;
+                    height: 20rem;
+                }
+            }
+
+            .c4{
+               // background-color: rgb(2, 11, 18);
+               width: 17%;
+                height: 20rem;
+                .cim4{
+                    width: 100%;
+                    height: 20rem;
+                }
+            }
+            .c5{
+               // background-color: aliceblue;
+                width: 17%;
+                height: 20rem;
+                .cim5{
+                    width: 100%;
+                    height: 20rem;
+                }
+            }
+             .c6{
+               // background-color: aliceblue;
+                width: 17%;
+                height: 20rem;
+                .cim6{
+                    width: 100%;
+                    height: 20rem;
+                }
+            }
+    }
+
+
+    
+}
+
+
+
+
+.card3{
+        width: 100%;
+        height: 26rem;
+       // background-color: antiquewhite;
+        .text3{
+            height: 6rem;
+            width: 95%;
+           // background-color: aqua;
+            text-align: left;
+        }
+        .cards3{
+            width: 100%;
+            height: 20rem;
+           // background-color: aliceblue;
+            display: flex;
+
+            .m1{
+                width: 16.8%;
+                height: 20rem;
+                .mimg1{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .m2{
+                width: 16.8%;
+                height: 20rem;
+                .mimg2{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .m3{
+                width: 16.8%;
+                height: 20rem;
+                .mimg3{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .m4{
+                width: 16.8%;
+                height: 20rem;
+                .mimg4{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .m5{
+                width: 16.8%;
+                height: 20rem;
+                .mimg5{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .m6{
+                width: 16.8%;
+                height: 20rem;
+                .mimg6{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             
+        }
+    }
+
+    .card4{
+        width: 100%;
+        height: 26rem;
+       // background-color: antiquewhite;
+        .text4{
+            height: 6rem;
+            width: 95%;
+           // background-color: aqua;
+            text-align: left;
+        }
+         .cards4{
+            width: 100%;
+            height: 20rem;
+           // background-color: aliceblue;
+            display: flex;
+
+            .b1{
+                width: 16.8%;
+                height: 20rem;
+                .bimg1{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .b2{
+                width: 16.8%;
+                height: 20rem;
+                .bimg2{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .b3{
+                width: 16.8%;
+                height: 20rem;
+                .bimg3{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .b4{
+                width: 16.8%;
+                height: 20rem;
+                .bimg4{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .b5{
+                width: 16.8%;
+                height: 20rem;
+                .bimg5{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             .b6{
+                width: 16.8%;
+                height: 20rem;
+                .bimg6{
+                    width: 100%;
+                    height: 100%;
+                }
+
+            }
+             
+        }
+    
+}
+
+.shop{
+    width: 100%;
+    height: 300vh;
+   // background-color: aliceblue; 
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    .row1{
+        width: 95%;
+        height: 18rem;
+       // background-color: antiquewhite;
+       
+        display: flex;
+        .imgs{
+            width: 17%;
+            height: 18rem;
+           // background-color: aqua;
+            .img{
+                width: 100%;
+                height: 100%;
+            }
+        }
+        
+    }
+
+    .row2{
+        width: 95%;
+        height: 20rem;
+       // background-color: antiquewhite;
+       
+
+        display: flex;
+         .imgs{
+            width: 17%;
+            height: 18rem;
+           // background-color: aqua;
+            .img{
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+    }
+    .row3{
+        width: 95%;
+        height: 20rem;
+       // background-color: antiquewhite;
+        
+        display: flex;
+        .imgs{
+            width: 17%;
+            height: 18rem;
+           // background-color: aqua;
+            .img{
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+    }
+    .row4{
+        width: 95%;
+        height: 20rem;
+       // background-color: antiquewhite;
+       
+        display: flex;
+         .imgs{
+            width: 17%;
+            height: 18rem;
+           // background-color: aqua;
+            .img{
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+    }
+    .row5{
+        width: 95%;
+        height: 20rem;
+       // background-color: antiquewhite;
+       
+        display: flex;
+         .imgs{
+            width: 17%;
+            height: 18rem;
+           // background-color: aqua;
+            .img{
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+    }
+    .row6{
+        width: 95%;
+        height: 20rem;
+       // background-color: antiquewhite;
+       
+        display: flex;
+        justify-content: center;
+        .imgs{
+            width: 17%;
+            height: 18rem;
+           // background-color: aqua;
+            .img{
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+}
+
+}

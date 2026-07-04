@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+.body{
+    background-color: rgba(245, 219, 223, 0.532);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    .box{
+        margin-top:7rem;
+        background-color: white;
+        width: 27%;
+height: 87vh;
+
+.img{
+   // background-color: aqua;
+    height: 20vh;
+    width: 100%;
+    .image{
+        width: 100%;
+    }
+}
+.login{
+   // background-color: blue;
+    width: 90%;
+    height: 20vh;
+    margin-top: 3rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    h5{
+        margin-left: 0rem;
+        top: 2rem;
+    }
+    .mobile{
+        width: 80%;
+        height: 2rem;
+    }
+}
+    }
+    
+}

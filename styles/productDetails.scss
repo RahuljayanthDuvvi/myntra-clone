@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+.product-page {
+  display: flex;
+  padding: 40px;
+  gap: 40px;
+  margin-top: 5rem;
+}
+
+/* LEFT */
+.left {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  flex: 1;
+}
+
+.left img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* RIGHT */
+.right {
+  flex: 1;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.name {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.rating {
+  background: #eafaf1;
+  padding: 5px 10px;
+  display: inline-block;
+  margin-bottom: 15px;
+  
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.mrp {
+  text-decoration: line-through;
+  margin-left: 10px;
+  color: gray;
+}
+
+.off {
+  color: orange;
+  margin-left: 10px;
+}
+
+.tax {
+  color: green;
+  margin-bottom: 20px;
+}
+
+/* COLORS */
+.colors img {
+  width: 50px;
+  margin-right: 10px;
+  border: 1px solid #ddd;
+}
+
+/* SIZE */
+.sizes button {
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+/* BUTTON */
+.bag {
+  margin-top: 20px;
+  padding: 15px;
+  width: 200px;
+  background: pink;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.sizes button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.sizes button.active {
+  background-color: #ff3f6c; // Myntra pink style
+  color: white;
+  border: 1px solid #ff3f6c;
+}
